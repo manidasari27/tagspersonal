@@ -13,4 +13,8 @@ input[type=checkbox] {
       progress {
 	        accent-color: hsl(39, 100%, 50%);
 	}
-
+div {
+  background-color: yellow;
+  color: red;
+  all: initial;
+}
